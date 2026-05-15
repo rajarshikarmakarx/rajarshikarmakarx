@@ -52,12 +52,7 @@
 
 ---
 
-## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RajarshiKarmakar1604&show_icons=true&theme=default&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajarshiKarmakar1604&layout=compact&theme=default&hide_border=true" height="160" />
-</p>
 
 <!-- Optional: GitHub streak stats -->
 <!-- <p align="center">
